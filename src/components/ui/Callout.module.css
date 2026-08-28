@@ -1,0 +1,52 @@
+.callout {
+  display: flex;
+  gap: 12px;
+  margin: 18px 0 0;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--pt-border);
+}
+
+.tip {
+  background: var(--pt-surface-callout-tip);
+  border-color: var(--pt-border-callout-tip);
+}
+
+.note {
+  background: var(--pt-surface-callout-note);
+  border-color: var(--pt-border);
+}
+
+.label {
+  flex: none;
+  height: 20px;
+  line-height: 18px;
+  padding: 1px 8px;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.tip .label {
+  background: var(--pt-orange-500);
+}
+
+.note .label {
+  background: var(--pt-navy-900);
+}
+
+.text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.tip .text {
+  color: #2E4A75;
+}
+
+.note .text {
+  color: var(--pt-text-700);
+}

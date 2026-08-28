@@ -1,0 +1,60 @@
+@import './tokens.css';
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--pt-surface-0);
+  font-family: var(--pt-font-sans);
+  color: var(--pt-text-900);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100vh;
+}
+
+a {
+  color: var(--pt-blue-600);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--pt-orange-500);
+}
+
+input::placeholder {
+  color: var(--pt-text-300);
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+figure {
+  margin: 0;
+}
+
+h2[id],
+h3[id] {
+  scroll-margin-top: calc(var(--pt-header-height) + 20px);
+}
+
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+button {
+  font-family: inherit;
+}
