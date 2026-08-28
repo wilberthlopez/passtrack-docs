@@ -1,0 +1,124 @@
+.hero {
+  background: linear-gradient(180deg, var(--pt-navy-900) 0%, var(--pt-navy-800) 100%);
+  color: #ffffff;
+}
+
+.heroInner {
+  max-width: var(--pt-max-width);
+  margin: 0 auto;
+  padding: 72px 40px 76px;
+  text-align: center;
+}
+
+.heroTitle {
+  margin: 0 0 12px;
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.heroSubtitle {
+  margin: 0 auto;
+  max-width: 640px;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--pt-text-on-navy);
+}
+
+.main {
+  max-width: var(--pt-content-max-width);
+  margin: 0 auto;
+  width: 100%;
+  padding: 52px 40px 90px;
+  flex: 1;
+}
+
+.eyebrow {
+  margin: 0 0 16px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: var(--pt-text-400);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.card,
+.helpCard {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.card {
+  background: var(--pt-surface-0);
+  border: 1px solid var(--pt-border);
+  color: var(--pt-text-900);
+}
+
+.card:hover {
+  border-color: var(--pt-blue-600);
+  box-shadow: 0 8px 24px rgba(22, 56, 110, 0.1);
+  color: var(--pt-text-900);
+}
+
+.cardIcon,
+.helpIcon {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.cardIcon {
+  background: var(--pt-surface-tint-blue);
+  color: var(--pt-navy-900);
+}
+
+.cardTitle {
+  font-size: 16.5px;
+  font-weight: 800;
+  color: var(--pt-navy-900);
+  margin-top: 2px;
+}
+
+.cardDescription {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--pt-text-500);
+}
+
+.cardCta {
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--pt-orange-500);
+}
+
+.helpCard {
+  background: var(--pt-surface-callout-help);
+  border: 1px solid var(--pt-border-callout-help);
+}
+
+.helpIcon {
+  background: var(--pt-orange-500);
+  color: #ffffff;
+}
+
+.helpLink {
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--pt-blue-600);
+}

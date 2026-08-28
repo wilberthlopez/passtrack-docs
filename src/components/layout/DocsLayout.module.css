@@ -1,0 +1,30 @@
+.grid {
+  max-width: var(--pt-max-width);
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: var(--pt-sidebar-width) minmax(0, 1fr) var(--pt-toc-width);
+  align-items: start;
+  flex: 1;
+}
+
+.main {
+  min-width: 0;
+  padding: 38px 56px 80px;
+}
+
+@media (max-width: 1080px) {
+  .grid {
+    grid-template-columns: var(--pt-sidebar-width) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .main {
+    padding: 28px 20px 60px;
+  }
+}

@@ -1,0 +1,42 @@
+.nav {
+  margin-top: 56px;
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--pt-border);
+  padding-top: 24px;
+}
+
+.link {
+  flex: 1;
+  min-width: 220px;
+  background: var(--pt-surface-0);
+  border: 1px solid var(--pt-border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: block;
+}
+
+.link:hover {
+  border-color: var(--pt-blue-600);
+}
+
+.next {
+  text-align: right;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: var(--pt-text-400);
+}
+
+.title {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--pt-navy-900);
+  margin-top: 4px;
+}

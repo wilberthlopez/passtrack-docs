@@ -1,0 +1,94 @@
+.wrap {
+  position: relative;
+  flex: 1;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.input {
+  width: 100%;
+  padding: 8px 14px 8px 34px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-family: inherit;
+  background: rgba(255, 255, 255, 0.12);
+  outline: none;
+  color: #ffffff;
+}
+
+.input:focus {
+  border-color: var(--pt-orange-500);
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.icon {
+  position: absolute;
+  left: 12px;
+  top: 7px;
+  color: var(--pt-text-on-navy-muted);
+  font-size: 14px;
+}
+
+.kbd {
+  position: absolute;
+  right: 10px;
+  top: 8px;
+  display: flex;
+  gap: 3px;
+  pointer-events: none;
+}
+
+.key {
+  font-size: 10.5px;
+  padding: 1px 5px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  color: var(--pt-text-on-navy-muted);
+  font-family: var(--pt-font-mono);
+}
+
+.results {
+  position: absolute;
+  top: 44px;
+  left: 0;
+  right: 0;
+  background: var(--pt-surface-0);
+  border: 1px solid var(--pt-border);
+  border-radius: 10px;
+  box-shadow: 0 16px 40px rgba(10, 25, 50, 0.25);
+  padding: 6px;
+  max-height: 380px;
+  overflow: auto;
+  z-index: 1;
+}
+
+.result {
+  display: block;
+  padding: 9px 10px;
+  border-radius: 8px;
+}
+
+.result:hover {
+  background: var(--pt-surface-tint-blue-soft);
+}
+
+.resultTitle {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--pt-text-900);
+}
+
+.resultMeta {
+  display: block;
+  font-size: 11.5px;
+  color: var(--pt-text-400);
+  margin-top: 1px;
+}
+
+.empty {
+  padding: 10px;
+  font-size: 13px;
+  color: var(--pt-text-400);
+}
